@@ -1,0 +1,14 @@
+[
+  {
+    "query": "What combines BM25 and dense semantic retrieval?",
+    "relevant_doc_ids": ["retrieval"]
+  },
+  {
+    "query": "Which metrics evaluate retrieval quality?",
+    "relevant_doc_ids": ["evaluation"]
+  },
+  {
+    "query": "What agent checks evidence before final answer generation?",
+    "relevant_doc_ids": ["agentic_rag"]
+  }
+]
