@@ -131,11 +131,14 @@ no_implicit_optional = true
 check_untyped_defs = true
 
 [[tool.mypy.overrides]]
+module = ["src.api.main"]
+disallow_untyped_decorators = false
+
+[[tool.mypy.overrides]]
 module = [
     "sentence_transformers.*",
     "rank_bm25.*",
     "faiss.*",
-    "qdrant_client.*",
     "mlflow.*"
 ]
 ignore_missing_imports = true
